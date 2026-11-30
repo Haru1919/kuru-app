@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuru Privacy Policy</title>
+<meta name="description" content="Kuru が Google のユーザーデータをどう扱うか。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav aria-label="ページ"><a href="./">Kuru</a><a href="privacy.html">プライバシーポリシー</a></nav>
+  <h1>プライバシーポリシー</h1>
+  <p class="lead">最終更新：2026年11月30日 / Last updated: November 30, 2026</p>
+
+  <h2>1. 対象</h2>
+  <p>このポリシーは、個人用アシスタント「Kuru」が Google アカウントのデータを扱う方法を説明します。Kuru を使うのは開発者本人だけです。</p>
+
+  <h2>2. 使う Google のデータと権限</h2>
+  <ul>
+    <li><code>gmail.readonly</code>：受信メールを読み、返信が必要なものを見つけ、返信の下書きを作るために使います。</li>
+    <li><code>gmail.send</code>：本人が承認した下書きを、そのまま 1 通送るためだけに使います。</li>
+  </ul>
+  <p>メールの削除・ラベル変更・転送・設定変更の権限は求めません。</p>
+
+  <h2>3. データの保存と共有</h2>
+  <ul>
+    <li>メールの内容は、判断と下書きのために一時的に処理します。本人の端末と本人が管理するクラウド環境の外には保存しません。</li>
+    <li>下書き作成のため、メール本文の必要な部分を AI モデル（Google Gemini API）に送ることがあります。</li>
+    <li>データを第三者に販売・共有・広告に利用することはありません。</li>
+    <li>認証情報（トークン）は、本人が管理する Google Cloud の Secret Manager に暗号化して保存します。</li>
+  </ul>
+
+  <h2>4. Google API の利用規約への準拠</h2>
+  <p>Kuru による Google API から受け取った情報の使用と他アプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>（Limited Use の要件を含む）に従います。</p>
+
+  <h2>5. 削除</h2>
+  <p>Google アカウントの「サードパーティ製のアプリとサービス」から Kuru のアクセスをいつでも取り消せます。取り消すと、保存していたトークンは使えなくなり、Kuru 側でも削除します。</p>
+
+  <h2>English summary</h2>
+  <p>Kuru is used only by its developer. It requests <code>gmail.readonly</code> to find messages needing a reply and draft responses, and <code>gmail.send</code> solely to send a single draft the developer has explicitly approved. Message content may be sent to the Google Gemini API to generate drafts. Data is never sold, shared with third parties, or used for advertising. Kuru's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time from the Google Account's third-party apps page.</p>
+
+  <footer>お問い合わせ / Contact: <a href="https://github.com/Haru1919/kuru-app/issues">GitHub Issues</a></footer>
+</main>
+</body>
+</html>
